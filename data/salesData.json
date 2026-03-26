@@ -1,0 +1,14 @@
+[
+  { "month": "2024-01", "sales": 1200, "product": "A" },
+  { "month": "2024-01", "sales": 800,  "product": "B" },
+  { "month": "2024-02", "sales": 1350, "product": "A" },
+  { "month": "2024-02", "sales": 950,  "product": "B" },
+  { "month": "2024-03", "sales": 1500, "product": "A" },
+  { "month": "2024-03", "sales": 1100, "product": "B" },
+  { "month": "2024-04", "sales": 1650, "product": "A" },
+  { "month": "2024-04", "sales": 1200, "product": "B" },
+  { "month": "2024-05", "sales": 1800, "product": "A" },
+  { "month": "2024-05", "sales": 1300, "product": "B" },
+  { "month": "2024-06", "sales": 1950, "product": "A" },
+  { "month": "2024-06", "sales": 1400, "product": "B" }
+]
